@@ -30,12 +30,12 @@
 <body class="bg-warmbg text-plum font-sans antialiased min-h-screen flex flex-col">
 
   <!-- Top Navbar (Tanpa Sidebar) -->
-  <header class="sticky top-0 z-30 bg-white border-b border-plum/10">
+  <header class="sticky top-0 z-30 bg-plum text-white border-b border-mauve/30 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-wrap items-center justify-between gap-4 py-3 lg:py-0 lg:h-16">
-        <!-- Kiri Atas: Logo LiteraKarya tanpa slogan -->
-        <a href="#home" class="flex items-center shrink-0 focus:outline-none" aria-label="LiteraKarya Home">
-          <svg class="h-8 w-auto" viewBox="0 0 220 52" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo LiteraKarya">
+        <!-- Kiri Atas: Logo LiteraKarya tanpa slogan (di wadah putih agar kontras tajam) -->
+        <a href="#home" class="flex items-center shrink-0 bg-white rounded-lg px-2.5 py-1 shadow-sm focus:outline-none" aria-label="LiteraKarya Home">
+          <svg class="h-7 w-auto" viewBox="0 0 220 52" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo LiteraKarya">
             <g transform="translate(2, 2)">
               <path d="M4 13C14 11 23 15 28 21V45C22 40 13 38 4 40V13Z" fill="#7D537B" fill-opacity="0.85"/>
               <path d="M56 13C46 11 37 15 32 21V45C38 40 47 38 56 40V13Z" fill="#EB6440"/>
@@ -57,26 +57,26 @@
 
         <!-- Menu Utama Horizontal -->
         <nav aria-label="Navigasi Utama" class="flex items-center gap-1 sm:gap-2 lg:gap-6 order-3 lg:order-2 w-full lg:w-auto overflow-x-auto pb-1 lg:pb-0">
-          <a href="#home" aria-current="page" class="px-2 py-2 lg:py-5 text-sm font-bold text-plum border-b-2 border-coral whitespace-nowrap">
+          <a href="#home" aria-current="page" class="px-2 py-2 lg:py-5 text-sm font-bold text-white border-b-2 border-coral whitespace-nowrap">
             Home
           </a>
-          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled px-2 py-2 lg:py-5 text-sm font-medium text-plum/45 border-b-2 border-transparent whitespace-nowrap cursor-not-allowed select-none">
+          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled px-2 py-2 lg:py-5 text-sm font-medium text-white/55 border-b-2 border-transparent whitespace-nowrap cursor-not-allowed select-none">
             Catalog
           </button>
-          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled px-2 py-2 lg:py-5 text-sm font-medium text-plum/45 border-b-2 border-transparent whitespace-nowrap cursor-not-allowed select-none">
+          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled px-2 py-2 lg:py-5 text-sm font-medium text-white/55 border-b-2 border-transparent whitespace-nowrap cursor-not-allowed select-none">
             Penerbitan &amp; Penyuntingan
           </button>
-          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled px-2 py-2 lg:py-5 text-sm font-medium text-plum/45 border-b-2 border-transparent whitespace-nowrap cursor-not-allowed select-none">
+          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled px-2 py-2 lg:py-5 text-sm font-medium text-white/55 border-b-2 border-transparent whitespace-nowrap cursor-not-allowed select-none">
             Kursus Penulisan
           </button>
-          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled px-2 py-2 lg:py-5 text-sm font-medium text-plum/45 border-b-2 border-transparent whitespace-nowrap cursor-not-allowed select-none">
+          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled px-2 py-2 lg:py-5 text-sm font-medium text-white/55 border-b-2 border-transparent whitespace-nowrap cursor-not-allowed select-none">
             Layanan Informasi
           </button>
         </nav>
 
         <!-- Pinggir Kanan Atas: Manajemen Akun (Disabled) -->
         <div class="order-2 lg:order-3 flex items-center">
-          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled inline-flex items-center gap-2 px-3.5 py-2 rounded-full border border-plum/15 bg-warmbg text-plum/45 text-xs sm:text-sm font-semibold cursor-not-allowed select-none">
+          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled inline-flex items-center gap-2 px-3.5 py-2 rounded-full border border-white/20 bg-white/10 text-white/65 text-xs sm:text-sm font-semibold cursor-not-allowed select-none">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
               <circle cx="12" cy="7" r="4"/>
