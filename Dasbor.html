@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home — LiteraKarya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            plum: "#2B1B3D",
+            mauve: "#7D537B",
+            coral: "#EB6440",
+            warmbg: "#FBF9FB"
+          },
+          fontFamily: {
+            serif: ['"Fraunces"', "Georgia", "serif"],
+            sans: ['"Overpass"', "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Overpass:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="bg-warmbg text-plum font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- Top Navbar (Tanpa Sidebar) -->
+  <header class="sticky top-0 z-30 bg-white border-b border-plum/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 py-3 lg:py-0 lg:h-16">
+        <!-- Kiri Atas: Logo LiteraKarya tanpa slogan -->
+        <a href="#home" class="flex items-center shrink-0 focus:outline-none" aria-label="LiteraKarya Home">
+          <svg class="h-8 w-auto" viewBox="0 0 220 52" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo LiteraKarya">
+            <g transform="translate(2, 2)">
+              <path d="M4 13C14 11 23 15 28 21V45C22 40 13 38 4 40V13Z" fill="#7D537B" fill-opacity="0.85"/>
+              <path d="M56 13C46 11 37 15 32 21V45C38 40 47 38 56 40V13Z" fill="#EB6440"/>
+              <path d="M9 9C18 8 25 12 29 18V42C24 37 16 35 9 37V9Z" fill="#FFFFFF" stroke="#2B1B3D" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M51 9C42 8 35 12 31 18V42C36 37 44 35 51 37V9Z" fill="#FFFFFF" stroke="#2B1B3D" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M4 14V41C14 38 24 41 30 48C36 41 46 38 56 41V14" stroke="#2B1B3D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M30 4L40 21L35 33H25L20 21L30 4Z" fill="#FFFFFF" stroke="#2B1B3D" stroke-width="2.5" stroke-linejoin="round"/>
+              <line x1="30" y1="4" x2="30" y2="18" stroke="#2B1B3D" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="30" cy="21" r="2.5" fill="#2B1B3D"/>
+              <path d="M25 33H30V42L25 39V33Z" fill="#7D537B"/>
+              <path d="M30 33H35V39L30 42V33Z" fill="#EB6440"/>
+              <rect x="25" y="33" width="10" height="7" rx="1" stroke="#2B1B3D" stroke-width="2"/>
+            </g>
+            <text x="68" y="36" font-family="'Fraunces', Georgia, serif" font-weight="700" font-size="25" letter-spacing="-0.3">
+              <tspan fill="#2B1B3D">Litera</tspan><tspan fill="#EB6440">Karya</tspan>
+            </text>
+          </svg>
+        </a>
+
+        <!-- Menu Utama Horizontal -->
+        <nav aria-label="Navigasi Utama" class="flex items-center gap-1 sm:gap-2 lg:gap-6 order-3 lg:order-2 w-full lg:w-auto overflow-x-auto pb-1 lg:pb-0">
+          <a href="#home" aria-current="page" class="px-2 py-2 lg:py-5 text-sm font-bold text-plum border-b-2 border-coral whitespace-nowrap">
+            Home
+          </a>
+          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled px-2 py-2 lg:py-5 text-sm font-medium text-plum/45 border-b-2 border-transparent whitespace-nowrap cursor-not-allowed select-none">
+            Catalog
+          </button>
+          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled px-2 py-2 lg:py-5 text-sm font-medium text-plum/45 border-b-2 border-transparent whitespace-nowrap cursor-not-allowed select-none">
+            Penerbitan &amp; Penyuntingan
+          </button>
+          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled px-2 py-2 lg:py-5 text-sm font-medium text-plum/45 border-b-2 border-transparent whitespace-nowrap cursor-not-allowed select-none">
+            Kursus Penulisan
+          </button>
+          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled px-2 py-2 lg:py-5 text-sm font-medium text-plum/45 border-b-2 border-transparent whitespace-nowrap cursor-not-allowed select-none">
+            Layanan Informasi
+          </button>
+        </nav>
+
+        <!-- Pinggir Kanan Atas: Manajemen Akun (Disabled) -->
+        <div class="order-2 lg:order-3 flex items-center">
+          <button type="button" disabled aria-disabled="true" title="Halaman belum tersedia" class="nav-disabled inline-flex items-center gap-2 px-3.5 py-2 rounded-full border border-plum/15 bg-warmbg text-plum/45 text-xs sm:text-sm font-semibold cursor-not-allowed select-none">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+            <span>Manajemen Akun</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Konten Utama Halaman Home -->
+  <main id="home" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-12">
+
+    <!-- 1. Bagian Promosi Karya -->
+    <section aria-labelledby="promo-heading" class="bg-white border border-plum/10 rounded-2xl shadow-sm overflow-hidden">
+      <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+        <!-- Teks Promosi & Ajakan Penulis -->
+        <div class="lg:col-span-7 p-6 sm:p-10 lg:p-12 space-y-5">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-coral/10 text-coral text-xs font-bold tracking-wide uppercase">
+            Sorotan &amp; Promosi Karya
+          </span>
+          <h1 id="promo-heading" class="font-serif text-3xl sm:text-4xl font-bold text-plum leading-tight">
+            Angkat Cerita Terbaikmu ke Pembaca Lebih Luas
+          </h1>
+          <p class="text-plum/75 text-sm sm:text-base leading-relaxed max-w-2xl">
+            Temukan karya unggulan pilihan kurator minggu ini atau promosikan naskah Anda sendiri melalui etalase utama LiteraKarya agar menjangkau ribuan pembaca aktif di seluruh Indonesia.
+          </p>
+
+          <!-- Sorotan Karya Unggulan -->
+          <div class="bg-warmbg border border-mauve/20 rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="space-y-1">
+              <p class="text-xs font-semibold uppercase tracking-wider text-mauve">Karya Unggulan Minggu Ini</p>
+              <h2 class="font-serif text-lg font-bold text-plum">Senja di Pelabuhan Sunda</h2>
+              <p class="text-xs sm:text-sm text-plum/70">Oleh Larasati Kinanti &bull; Novel Fiksi Sejarah &bull; 42 Bab</p>
+            </div>
+            <a href="#pilihan-bacaan" class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-coral text-white text-sm font-semibold hover:bg-coral/90 transition-colors shrink-0">
+              Baca Pilihan
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#pilihan-bacaan" class="inline-flex items-center justify-center px-6 py-2.5 rounded-lg bg-plum text-white text-sm font-semibold hover:bg-plum/90 transition-colors">
+              Jelajahi Bacaan
+            </a>
+            <span class="text-xs sm:text-sm text-mauve font-medium">
+              Ingin karyamu tampil di sini? Siapkan naskah terbaikmu untuk dipromosikan.
+            </span>
+          </div>
+        </div>
+
+        <!-- Visual Showcase Kartu Sampul -->
+        <div class="lg:col-span-5 bg-warmbg border-t lg:border-t-0 lg:border-l border-plum/10 p-6 sm:p-10 flex items-center justify-center">
+          <div class="w-full max-w-xs bg-white border border-plum/10 rounded-xl p-4 shadow-sm">
+            <div class="aspect-[3/4] rounded-lg bg-plum text-white p-5 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-white/15 text-[11px] font-semibold tracking-wide">
+                  Novel Pilihan
+                </span>
+                <span class="text-coral text-xs font-bold">★ 4.9</span>
+              </div>
+              <div class="space-y-2">
+                <div class="w-10 h-0.5 bg-coral"></div>
+                <p class="font-serif text-2xl font-bold leading-snug">Senja di Pelabuhan Sunda</p>
+                <p class="text-xs text-white/75">Larasati Kinanti</p>
+              </div>
+            </div>
+            <div class="pt-3 flex items-center justify-between text-xs text-plum/70">
+              <span>Edisi Digital &amp; Cetak</span>
+              <span class="font-semibold text-mauve">Terpopuler</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Bagian Pilihan Bacaan -->
+    <section id="pilihan-bacaan" aria-labelledby="bacaan-heading" class="space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-plum/10 pb-4">
+        <div class="space-y-1">
+          <h2 id="bacaan-heading" class="font-serif text-2xl sm:text-3xl font-bold text-plum">
+            Pilihan Bacaan
+          </h2>
+          <p class="text-sm text-plum/70">
+            Kurasi novel, cerpen, puisi, dan esai pilihan untuk menemani waktu membaca Anda.
+          </p>
+        </div>
+
+        <!-- Filter Kategori Sederhana -->
+        <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter kategori bacaan">
+          <button type="button" data-category="Semua" class="filter-chip px-3.5 py-1.5 rounded-full text-xs font-semibold bg-coral text-white transition-colors">
+            Semua
+          </button>
+          <button type="button" data-category="Novel" class="filter-chip px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-plum border border-plum/15 hover:border-mauve transition-colors">
+            Novel
+          </button>
+          <button type="button" data-category="Cerpen" class="filter-chip px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-plum border border-plum/15 hover:border-mauve transition-colors">
+            Cerpen
+          </button>
+          <button type="button" data-category="Puisi" class="filter-chip px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-plum border border-plum/15 hover:border-mauve transition-colors">
+            Puisi
+          </button>
+          <button type="button" data-category="Esai" class="filter-chip px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-plum border border-plum/15 hover:border-mauve transition-colors">
+            Esai
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid Kartu Pilihan Bacaan -->
+      <div id="reading-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Kartu 1: Novel -->
+        <article data-category="Novel" class="reading-card bg-white border border-plum/10 rounded-xl overflow-hidden shadow-sm hover:shadow-md hover:border-mauve/40 transition-all flex flex-col">
+          <div class="h-44 bg-plum p-5 flex flex-col justify-between text-white">
+            <span class="self-start px-2.5 py-0.5 rounded-full bg-coral text-white text-[11px] font-semibold">Novel</span>
+            <h3 class="font-serif text-lg font-bold leading-snug">Jejak Aksara di Timur</h3>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-3">
+            <div class="space-y-1.5">
+              <p class="text-xs font-semibold text-mauve">Oleh Nadia Aksara</p>
+              <p class="text-sm text-plum/75 leading-relaxed">
+                Perjalanan seorang jurnalis muda menelusuri naskah kuno yang hilang di pesisir kepulauan timur.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-plum/10 flex items-center justify-between text-xs text-plum/60">
+              <span>28 Bab</span>
+              <span class="font-semibold text-plum">Fiksi Sejarah</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kartu 2: Cerpen -->
+        <article data-category="Cerpen" class="reading-card bg-white border border-plum/10 rounded-xl overflow-hidden shadow-sm hover:shadow-md hover:border-mauve/40 transition-all flex flex-col">
+          <div class="h-44 bg-mauve p-5 flex flex-col justify-between text-white">
+            <span class="self-start px-2.5 py-0.5 rounded-full bg-white text-plum text-[11px] font-semibold">Cerpen</span>
+            <h3 class="font-serif text-lg font-bold leading-snug">Catatan Kopi &amp; Hujan</h3>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-3">
+            <div class="space-y-1.5">
+              <p class="text-xs font-semibold text-mauve">Oleh Raka Pratama</p>
+              <p class="text-sm text-plum/75 leading-relaxed">
+                Dua belas kisah singkat tentang pertemuan tak terduga di kedai kopi sudut kota saat senja turun.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-plum/10 flex items-center justify-between text-xs text-plum/60">
+              <span>12 Cerita</span>
+              <span class="font-semibold text-plum">Slice of Life</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kartu 3: Puisi -->
+        <article data-category="Puisi" class="reading-card bg-white border border-plum/10 rounded-xl overflow-hidden shadow-sm hover:shadow-md hover:border-mauve/40 transition-all flex flex-col">
+          <div class="h-44 bg-plum/90 p-5 flex flex-col justify-between text-white">
+            <span class="self-start px-2.5 py-0.5 rounded-full bg-coral text-white text-[11px] font-semibold">Puisi</span>
+            <h3 class="font-serif text-lg font-bold leading-snug">Pelabuhan Sunyi</h3>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-3">
+            <div class="space-y-1.5">
+              <p class="text-xs font-semibold text-mauve">Oleh Kirana Dewi</p>
+              <p class="text-sm text-plum/75 leading-relaxed">
+                Antologi sajak lirik yang merangkum kenangan masa kecil, ombak laut, dan harapan yang tenang.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-plum/10 flex items-center justify-between text-xs text-plum/60">
+              <span>35 Bait</span>
+              <span class="font-semibold text-plum">Antologi</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kartu 4: Esai -->
+        <article data-category="Esai" class="reading-card bg-white border border-plum/10 rounded-xl overflow-hidden shadow-sm hover:shadow-md hover:border-mauve/40 transition-all flex flex-col">
+          <div class="h-44 bg-coral p-5 flex flex-col justify-between text-white">
+            <span class="self-start px-2.5 py-0.5 rounded-full bg-plum text-white text-[11px] font-semibold">Esai</span>
+            <h3 class="font-serif text-lg font-bold leading-snug">Membaca Kota dengan Kata</h3>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-3">
+            <div class="space-y-1.5">
+              <p class="text-xs font-semibold text-mauve">Oleh Bima Sakti</p>
+              <p class="text-sm text-plum/75 leading-relaxed">
+                Kumpulan esai reflektif tentang ruang publik, arsitektur ingatan, dan kebiasaan membaca masyarakat urban.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-plum/10 flex items-center justify-between text-xs text-plum/60">
+              <span>9 Esai</span>
+              <span class="font-semibold text-plum">Budaya &amp; Sosial</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Sederhana -->
+  <footer class="bg-white border-t border-plum/10 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-plum/65">
+      <p>&copy; 2026 LiteraKarya. Seluruh hak cipta dilindungi.</p>
+      <p class="text-mauve font-medium">Platform Penulisan Kreatif &amp; Penerbitan Digital</p>
+    </div>
+  </footer>
+
+  <script>
+    // Pastikan menu yang nonaktif tetap tidak dapat diklik
+    document.querySelectorAll(".nav-disabled").forEach(function (el) {
+      el.addEventListener("click", function (e) {
+        e.preventDefault();
+      });
+    });
+
+    // Filter kategori sederhana pada bagian Pilihan Bacaan
+    const filterButtons = document.querySelectorAll(".filter-chip");
+    const readingCards = document.querySelectorAll(".reading-card");
+
+    filterButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const selected = btn.getAttribute("data-category");
+
+        filterButtons.forEach(function (b) {
+          b.classList.remove("bg-coral", "text-white");
+          b.classList.add("bg-white", "text-plum", "border", "border-plum/15");
+        });
+        btn.classList.add("bg-coral", "text-white");
+        btn.classList.remove("bg-white", "text-plum", "border", "border-plum/15");
+
+        readingCards.forEach(function (card) {
+          const cardCategory = card.getAttribute("data-category");
+          if (selected === "Semua" || cardCategory === selected) {
+            card.classList.remove("hidden");
+          } else {
+            card.classList.add("hidden");
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
